@@ -4,6 +4,7 @@
   src: url('caligraphy/EBGaramond-VariableFont_wght.woff2') format('woff2');
   font-weight: 100 900; /* Variable font range: 100 to 900 */
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
@@ -11,6 +12,7 @@
   src: url('caligraphy/EBGaramond-Italic-VariableFont_wght.woff2') format('woff2');
   font-weight: 100 900; /* Variable font range: 100 to 900 */
   font-style: italic;
+  font-display: swap;
 }
 
 /* Fallback to static fonts if variable fonts are unsupported */
@@ -19,6 +21,7 @@
   src: url('caligraphy/EBGaramond-Regular.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
@@ -26,6 +29,7 @@
   src: url('caligraphy/EBGaramond-Italic.woff2') format('woff2');
   font-weight: 400;
   font-style: italic;
+  font-display: swap;
 }
 
 @font-face {
@@ -33,6 +37,7 @@
   src: url('caligraphy/EBGaramond-Medium.woff2') format('woff2');
   font-weight: 500;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
@@ -40,6 +45,7 @@
   src: url('caligraphy/EBGaramond-MediumItalic.woff2') format('woff2');
   font-weight: 500;
   font-style: italic;
+  font-display: swap;
 }
 
 @font-face {
@@ -47,6 +53,7 @@
   src: url('caligraphy/EBGaramond-SemiBold.woff2') format('woff2');
   font-weight: 600;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
@@ -54,6 +61,7 @@
   src: url('caligraphy/EBGaramond-SemiBoldItalic.woff2') format('woff2');
   font-weight: 600;
   font-style: italic;
+  font-display: swap;
 }
 
 @font-face {
@@ -61,6 +69,7 @@
   src: url('caligraphy/EBGaramond-Bold.woff2') format('woff2');
   font-weight: 700;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
@@ -68,6 +77,7 @@
   src: url('caligraphy/EBGaramond-BoldItalic.woff2') format('woff2');
   font-weight: 700;
   font-style: italic;
+  font-display: swap;
 }
 
 @font-face {
@@ -75,6 +85,7 @@
   src: url('caligraphy/EBGaramond-ExtraBold.woff2') format('woff2');
   font-weight: 800;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
@@ -82,6 +93,7 @@
   src: url('caligraphy/EBGaramond-ExtraBoldItalic.woff2') format('woff2');
   font-weight: 800;
   font-style: italic;
+  font-display: swap;
 }
 
 /*Font for the big title */
@@ -90,6 +102,7 @@
   src: url('caligraphy/LibreBaskerville-Bold.woff2') format('woff2');
   font-weight: 600;
   font-style: normal;
+  font-display: swap;
 }
 
 /* Font-face declaration for Lasance Initials */
@@ -103,7 +116,7 @@
 
 /* Existing styles */
 body {
-  font-family: 'EB Garamond Local', serif;
+  font-family: 'EB Garamond Local', Georgia, serif;
   font-size: 14pt;
   font-weight: 400;
   line-height: 1.4;
@@ -136,13 +149,19 @@ header {
     margin-top: 0; /* Changed from -20px */
     padding-top: 15px; /* Remove env(safe-area-inset-top) for now */
 }
-header h1 {
-    font-family: 'Libre Baskerville', serif;
+header h1,
+header .site-title {
+    font-family: 'Libre Baskerville', Georgia, serif;
+    font-size: 2em;
+    margin: 0.67em 0;
+    font-weight: normal;
+    text-align: center;
 }
-header h1 a {
+header h1 a,
+header .site-title a {
     text-decoration: none !important; /* Override WebKit underline */
     color: #d4b038 !important; /* Override WebKit color */
-    cursor: default !important; /* Override WebKit cursor */
+    cursor: pointer;
     background-color: #000000;
     border: 2px solid #000000;
     border-radius: 5px;
@@ -150,7 +169,8 @@ header h1 a {
     padding: 10px 20px;
     transition: background-color 0.3s;
 }
-header h1 a:hover {
+header h1 a:hover,
+header .site-title a:hover {
     background-color: #000000;
 }
 nav ul {
@@ -168,13 +188,16 @@ nav ul {
 header nav ul li a {
     color: #d4b038 !important; /* Override WebKit color */
     text-decoration: none !important; /* Override WebKit underline */
-    cursor: default !important; /* Override WebKit cursor */
+    cursor: pointer;
     font-weight: bold;
     background-color: #000000 !important;
     padding: 8px 15px;
     border: 2px solid #000000 !important;
     border-radius: 5px;
     transition: background-color 0.3s;
+}
+header nav ul li a[aria-current="page"] {
+    border-bottom: 2px solid #d4b038 !important;
 }
 header nav ul li a:hover {
     text-decoration: none !important; /* Ensure no underline on hover */
@@ -473,7 +496,7 @@ footer {
     gap: 10px;
   }
   .latin-column{
-    font-size: 16pt
+    font-size: 12pt
   }
   .prayer-selection select {
     min-width: 250px;
@@ -513,7 +536,7 @@ footer {
 
   /* Two-column layout becomes single column with toggle */
   .paracol {
-    display: block;
+    display: flex;
   }
 
   .column-left,
@@ -534,10 +557,15 @@ footer {
   }
 
   /* Header fixes */
-  header h1 {
+  header h1,
+  header .site-title {
     font-size: 1.5em;
     line-height: 1.2;
     overflow-y: hidden;
+  }
+
+  h2 {
+    font-size: 1.5em;
   }
 
   header nav ul {
@@ -630,6 +658,11 @@ footer {
 }
 
 .page-navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
   text-align: center;
   margin: 30px 0;
 }
@@ -785,7 +818,7 @@ header nav:not(nav ul) a:hover {
     padding: 12px;
     border: 2px solid #ddd;
     border-radius: 4px;
-    font-family: 'EB Garamond', serif;
+    font-family: 'EB Garamond Local', Georgia, serif;
     font-size: 1em;
     box-sizing: border-box;
 }
@@ -854,7 +887,7 @@ header nav:not(nav ul) a:hover {
     padding: 15px 30px;
     border: none;
     border-radius: 4px;
-    font-family: 'EB Garamond', serif;
+    font-family: 'EB Garamond Local', Georgia, serif;
     font-size: 1.1em;
     font-weight: bold;
     letter-spacing: 0.05em;
@@ -964,5 +997,283 @@ header nav:not(nav ul) a:hover {
     
     .commission-form {
         padding: 20px;
+    }
+}
+
+/* Accessibility, SEO & AEO Traditional Print Components */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    z-index: 1000;
+    background: #000000;
+    color: #d4b038;
+    padding: 10px 16px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.skip-link:focus {
+    left: 10px;
+    top: 10px;
+    outline: 2px solid #d4b038;
+}
+
+.breadcrumb {
+    text-align: center;
+    font-size: 0.88em;
+    color: #555;
+    margin: 0 0 18px 0;
+}
+
+.breadcrumb ol {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+}
+
+.breadcrumb li + li::before {
+    content: "›";
+    margin-right: 6px;
+    color: #DC143C;
+}
+
+.breadcrumb a {
+    color: #333;
+    text-decoration: none;
+    border-bottom: 1px solid #d8d0c0;
+}
+
+.breadcrumb a:hover {
+    color: #DC143C;
+    border-bottom-color: #DC143C;
+}
+
+.lead-summary {
+    max-width: 780px;
+    margin: 12px auto 28px auto;
+    padding: 16px 22px;
+    border-top: 1px solid #e0d9cc;
+    border-bottom: 1px solid #e0d9cc;
+    text-align: left;
+    font-size: 1.05em;
+    line-height: 1.55;
+}
+
+.lead-summary p {
+    margin: 0;
+}
+
+.hour-intro {
+    max-width: 780px;
+    margin: 8px auto 20px auto;
+    text-align: center;
+    font-style: italic;
+    color: #333;
+    line-height: 1.5;
+}
+
+.nocturn-jump-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 12px auto 22px auto;
+    font-size: 0.92em;
+}
+
+.nocturn-jump-links a {
+    color: #DC143C;
+    text-decoration: none;
+    padding: 4px 10px;
+    border: 1px solid #e0d9cc;
+    border-radius: 3px;
+}
+
+.nocturn-jump-links a:hover {
+    border-color: #DC143C;
+}
+
+.hours-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin: 20px 0 32px 0;
+}
+
+.hour-card {
+    display: block;
+    padding: 18px 20px;
+    border: 1px solid #e0d9cc;
+    border-top: 3px solid #DC143C;
+    background-color: #fffdf9;
+    text-decoration: none;
+    color: #000000;
+    text-align: left;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.hour-card:hover {
+    border-color: #DC143C;
+    background-color: #fcf7ee;
+}
+
+.hour-card h3 {
+    margin: 0 0 6px 0;
+    font-size: 1.25em;
+    font-weight: 600;
+    color: #000000;
+}
+
+.hour-card .hour-latin {
+    font-style: italic;
+    color: #DC143C;
+    font-size: 0.92em;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.hour-card p {
+    margin: 0;
+    font-size: 0.95em;
+    line-height: 1.45;
+    color: #222;
+}
+
+.schedule-table-wrap {
+    margin: 18px 0 30px 0;
+    overflow-x: auto;
+}
+
+.schedule-table {
+    width: 100%;
+    max-width: 780px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    font-size: 0.98em;
+    text-align: left;
+}
+
+.schedule-table caption {
+    caption-side: bottom;
+    padding-top: 8px;
+    font-style: italic;
+    font-size: 0.88em;
+    color: #555;
+    text-align: center;
+}
+
+.schedule-table th,
+.schedule-table td {
+    padding: 10px 14px;
+    border-bottom: 1px solid #e0d9cc;
+    vertical-align: top;
+}
+
+.schedule-table thead th {
+    border-top: 2px solid #000000;
+    border-bottom: 2px solid #000000;
+    font-weight: 600;
+    color: #000000;
+}
+
+.schedule-table a {
+    color: #DC143C;
+    text-decoration: none;
+    border-bottom: 1px solid #e0b4bd;
+}
+
+.schedule-table a:hover {
+    border-bottom-color: #DC143C;
+}
+
+.faq-section {
+    max-width: 780px;
+    margin: 36px auto 24px auto;
+    text-align: left;
+}
+
+.faq-item {
+    border-bottom: 1px solid #e0d9cc;
+    padding: 12px 0;
+}
+
+.faq-item summary {
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1.05em;
+    color: #000000;
+    list-style: none;
+    position: relative;
+    padding-right: 24px;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    position: absolute;
+    right: 4px;
+    top: 0;
+    color: #DC143C;
+    font-weight: normal;
+}
+
+.faq-item[open] summary::after {
+    content: "−";
+}
+
+.faq-item p {
+    margin: 10px 0 4px 0;
+    line-height: 1.55;
+    color: #222;
+}
+
+.footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    font-size: 0.92em;
+}
+
+.footer-nav a {
+    color: #e6dcc6;
+    text-decoration: none;
+}
+
+.footer-nav a:hover {
+    color: #d4b038;
+}
+
+.footer-note {
+    font-size: 0.88em;
+    color: #ccc;
+}
+
+@media (max-width: 768px) {
+    .hours-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .lead-summary {
+        padding: 12px 14px;
+        font-size: 1em;
+    }
+
+    .schedule-table th,
+    .schedule-table td {
+        padding: 8px 10px;
+        font-size: 0.9em;
+    }
+
+    .faq-item summary {
+        font-size: 1em;
     }
 }

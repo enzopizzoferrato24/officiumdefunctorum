@@ -1,0 +1,34 @@
+# Officium Defunctorum — Traditional Roman Office of the Dead
+
+> Complete traditional Roman Office of the Dead (*Officium Defunctorum*) from the 1568 Roman Breviary, incorporating the additional funeral and anniversary orations of the 1614 Roman Ritual, presented online in facing Latin and modernized Douay-Rheims English text with rubrics and indulgences. Published by Canticum Salomonis in collaboration with Tithe for Tradition.
+
+## Liturgical Texts
+
+- [Preparation (Prayers Before and After the Office)](https://officiumdefunctorum.com/preparation.html): Traditional indulgenced Latin and English prayers recited before (*Aperi Domine*) and after (*Sacrosanctae et individuae Trinitati*) the Divine Office, with rubrics and historical indulgence references (Pope Leo X; Pope Pius XI, 1933).
+- [Vespers (Evening Prayer)](https://officiumdefunctorum.com/vespers.html): Complete Latin and English text of Vespers of the Dead (*Placebo Domino*), including Psalms 114, 119, 120, 129 (*De Profundis*), 137, the *Magnificat* (Canticle of the Blessed Virgin Mary), Psalm 145, and funeral/anniversary orations.
+- [Matins / Mattins (Night Prayer, Three Nocturns)](https://officiumdefunctorum.com/mattins.html): Complete Latin and English text of Matins of the Dead, including the Invitatory (*Regem, cui omnia vivunt*), Psalm 94 (*Venite*), the First Nocturn (Psalms 5, 6, 7; Lessons I–III from Job), Second Nocturn (Psalms 22, 24, 26; Lessons IV–VI from Job), Third Nocturn (Psalms 39, 40, 41; Lessons VII–IX from Job), and closing orations.
+- [Lauds (Morning Prayer)](https://officiumdefunctorum.com/lauds.html): Complete Latin and English text of Lauds of the Dead, including Psalm 50 (*Miserere*), Psalms 64, 62, 66, the Canticle of Ezechias, Psalms 148–150, the *Benedictus* (Canticle of Zachary), Psalm 129 (*De Profundis*), and closing orations.
+
+## Background, Meditation & Print Edition
+
+- [About the Office of the Dead & Indulgences](https://officiumdefunctorum.com/): Overview of the Office of the Dead, quick directory to each Hour, weekday Nocturn rotation table, history of chantries and the purgatorial economy, traditional indulgences, and frequently asked questions.
+- [A Meditation on the Office of the Dead](https://officiumdefunctorum.com/meditation.html): Excerpt from *The Liturgical Year* (vol. 15, pp. 82–87) by Dom Prosper Guéranger, O.S.B., translated by the Benedictines of Stanbrook Abbey (London, 1903), reflecting on the mystical meaning of the Office and the souls in Purgatory.
+- [Pocket Book Edition & Prayer Commissions](https://officiumdefunctorum.com/purchase.html): Details on the Canticum Salomonis 4×6 inch pocket softcover Latin-English edition of the 1568 Roman Office of the Dead (available on Amazon, ASIN `B0DFGPNVHB`), and how to commission laypeople to recite the Office of the Dead for deceased loved ones ($10 stipend per Office).
+
+## Quick Reference Facts
+
+- **Liturgical Source**: Traditional Latin text of the 1568 Roman Breviary, with additional funeral and anniversary orations from the 1614 Roman Ritual (second prayer for the day of burial; three-day, week, and month anniversaries; supreme pontiff; bishop; priests; man; woman; brethren, kinsfolk, and benefactors).
+- **English Translation**: Modernized-spelling original Douay-Rheims version for the psalms, with rubrics in English.
+- **Weekday Nocturn Schedule (when reciting one Nocturn of Matins)**:
+  - Monday & Thursday: First Nocturn (Psalms 5, 6, 7; Lessons I–III)
+  - Tuesday & Friday: Second Nocturn (Psalms 22, 24, 26; Lessons IV–VI)
+  - Wednesday & Saturday: Third Nocturn (Psalms 39, 40, 41; Lessons VII–IX)
+  - All Souls' Day (November 2), Day of Burial & Solemn Occasions: All Three Nocturns with the Invitatory and Psalm 94 (antiphons doubled)
+- **Traditional Indulgences**:
+  - Matins with Lauds: 7 years
+  - One Nocturn with Lauds: 5 years
+  - Vespers: 5 years
+  - Matins (or at least one Nocturn) with Lauds daily throughout an entire month: plenary indulgence under the usual conditions
+  - Source cited: *Breve Ap.*, 2 Apr. 1921; *S. Paen. Ap.*, 15 Jun. 1936. Preparatory prayer *Aperi Domine* and concluding prayer *Sacrosanctae*: 3 years each (Pope Pius XI, 17 Nov. 1933 and 1 Dec. 1933; Pope Leo X also granted remission of defects from human frailty for *Sacrosanctae*).
+- **Publisher & Collaboration**: Canticum Salomonis (`https://sicutincensum.wordpress.com/`) and Tithe for Tradition (`https://tithefortradition.org`).
+- **Contact**: `canticumsalomonis@gmail.com` / `tithefortradition@gmail.com`.
